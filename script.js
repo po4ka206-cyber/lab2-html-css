@@ -1,0 +1,1 @@
+document.querySelectorAll('form[data-demo]').forEach(form=>{form.addEventListener('submit',event=>{event.preventDefault();form.querySelector('output').textContent='Форма заполнена. Это учебный пример: данные на сервер не отправляются.'});form.addEventListener('reset',()=>{form.querySelector('output').textContent=''})});
